@@ -1,0 +1,26 @@
+{
+  "name": "cat.kittyn.animationhierarchyeditor",
+  "displayName": "cátte — Animation Hierarchy Editor",
+  "version": "1.0.1",
+  "description": "A Unity tool for easily modifying animation hierarchy paths within animation clips.",
+  "gitDependencies": {},
+  "vpmDependencies": {},
+  "author": {
+    "name": "kittyn",
+    "email": "cat@kittyn.cat",
+    "url": "https://kittyn.cat"
+  },
+  "legacyFolders": {},
+  "legacyFiles": {},
+  "type": "tool",
+  "unity": "2019.4",
+  "license": "MIT",
+  "keywords": [
+    "kittyn",
+    "catte",
+    "unity",
+    "animation",
+    "editor",
+    "tool"
+  ]
+}
